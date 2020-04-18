@@ -1,5 +1,5 @@
 - JP1: If opened, disables the *Power-Up Reset* (Default: Closed).
-- JP2: Chooses whether Agnus pin 19 is connected to A19 (Middle + Bottom, Default) or A23 (Middle + Top). This has to do with the trapdoor memory being mapped to Chip or Fast RAM, but more info is needed.
+- JP2: Chooses whether Agnus pin 59 is connected to A19 (Middle + Bottom, Default) or A23 (Middle + Top). This has to do with the trapdoor memory being mapped to Chip or Fast RAM, but more info is needed.
 - JP3: Swaps upper and lower RAM banks (Default: Horizontal).
 - JP4A/B: Bypasses U32 for 512K system (Default: Open).
 - JP7A: Allows connecting the /EXTICK signal to pin 32 of the Trapdoor Connector (Middle + Right). Can also be used to permanently grounds /EXTICK (Middle + Left), no idea why. (Default: Fully open).
