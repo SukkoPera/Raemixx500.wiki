@@ -1,4 +1,4 @@
-Besides using the original A500 power connector, which can be expensive to get hold of, you can use common and cheap DIN-6 or DIN-8 connectors. 
+Besides using the original A500 power connector, which can be expensive to get hold of, Rämixx500 supports common and cheap DIN-6 or DIN-8 connectors. 
 
 I'm not providing wiring diagrams at this stage but you can easily make your own:
 1. UNSOLDER the Line Filter (LF1 or LF99). This will effectively isolate the power connector.
