@@ -5,4 +5,4 @@ Rämixx500 has an integrated Drive Switcher. This works similarly to the [[Kicks
 | Normal Behaviour | 0  | 1           |
 | External DF0:    | 1  | 0 (or open) |
 
-This is a pretty basic method of switching drives and will require a physical connection between the pins. If you want a more advanced design that can switch drives using logic levels, have a look at OpenDriveSwitcher.
+This is a pretty basic method of switching drives and will require a physical connection between the pins. If you want a more advanced design that can switch drives using logic levels, have a look at [OpenAmigaDriveSwitcher](https://github.com/SukkoPera/OpenAmigaDriveSwitcher).
