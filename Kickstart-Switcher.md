@@ -30,4 +30,4 @@ If using a 27C800 EPROM you will be limited to 2 slots, as you will have to keep
 
 You can mix and match 256k and 512k slots freely, as long as you understand what you are doing and set the jumpers correctly. The Address Ranges in the tables above should help you with this.
 
-You can also wire SPDT switches to the J91-93 jumpers and leave them hanging in your trapdoor if you want to be able to change your Kickstart image without opening your Amiga (Warning: Drilling holes is frowned upon!). Note though that this is a pretty basic method of switching ROMS. If you want a more advanced switcher, place all your jumpers in the *DIR* position and have a look at OpenKickstartSwitcher.
+You can also wire SPDT switches to the J91-93 jumpers and leave them hanging in your trapdoor if you want to be able to change your Kickstart image without opening your Amiga (Warning: Drilling holes is frowned upon!). Note though that this is a pretty basic method of switching ROMS. If you want a more advanced switcher, place all your jumpers in the *DIR* position and have a look at [OpenKickstartSwitcher](https://github.com/SukkoPera/OpenKickstartSwitcher).
