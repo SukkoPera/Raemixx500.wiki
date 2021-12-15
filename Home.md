@@ -1,4 +1,4 @@
-## Welcome to the Raemixx500 wiki!
+## Welcome to the Rämixx500 wiki!
 
 Rämixx500 is an Open Hardware remake of the Commodore Amiga 500+ mainboard, revision 8A.1.
 
