@@ -4,4 +4,4 @@ Rämixx500 is an Open Hardware remake of the Commodore Amiga 500+ mainboard, rev
 
 ![Board](https://raw.githubusercontent.com/SukkoPera/Raemixx500/master/img/render-top.png)
 
-This wiki contains information about the assembly, installation and configuration of the board. Please use the menu on the right.
+This wiki contains information about the assembly, installation and configuration of the board. Please use the menu on the right to explore its contents.
