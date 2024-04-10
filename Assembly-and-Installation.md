@@ -6,7 +6,17 @@ Following are a few general indications.
 Let's start with the items that are the hardest to obtain, since they are custom parts that were built on commission for Commodore and are no longer into production. You will either need to recover these from a failed board or buy them from someone.
 
 ### Custom Chips
-The first thing you will need to recover are all the custom Commodore ICs, of course. Make sure you are using an 8375 Agnus, and populate C99 accordingly.
+The first thing you will need to recover are all the custom Commodore ICs, of course. You can use either a SuperDenise as on the A500+ or an "ordinary" Denise. As for the Agnus, an 8375 Agnus is required, but there are different "models" of those and only the following ones are compatible:
+* 390544-01 (PAL)
+* 390544-02 (NTSC)
+* 318069-10 (PAL)
+* 318069-11 (NTSC)
+
+These were used on A500+ and A600 computers. Other 8375 chips were used on A3000s and those are NOT compatible.
+
+Only populate C99 if you are using a 318069-10 or -11 Agnus, otherwise do NOT solder anything in that position.
+
+It would be relatively trivial to add support for older Agnuses. As with any other improvement, feel free to do it and open a Pull Request.
 
 ### DB-23 Connectors
 The Video and Floppy connectors are non-standard DB-23.
