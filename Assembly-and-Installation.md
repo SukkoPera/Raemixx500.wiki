@@ -6,7 +6,7 @@ Following are a few general indications.
 Let's start with the items that are the hardest to obtain, since they are custom parts that were built on commission for Commodore and are no longer into production. You will either need to recover these from a failed board or buy them from someone.
 
 ### Custom Chips
-The first thing you will need to recover are all the custom Commodore ICs, of course. You can use either a SuperDenise as on the A500+ or an "ordinary" Denise. As for the Agnus, an 8375 Agnus is required, but there are different "models" of those and only the following ones are compatible:
+The first thing you will need to recover are all the custom Commodore ICs, of course. You can use either a SuperDenise (MOS 8373) as on the A500+ (a PLCC chip from an A600 will also work with an adapter) or an "ordinary" Denise (MOS 8362Rx). As for the Agnus, an 8375 Agnus is required but there are different "models" of those and only the following ones are compatible:
 * 390544-01 (PAL)
 * 390544-02 (NTSC)
 * 318069-10 (PAL)
