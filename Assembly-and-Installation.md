@@ -1,4 +1,4 @@
-A complete Bill Of Materials is not available at the moment, but Richard Körber put together [this very nice document](https://shred.github.io/a500-bom/index.html)
+A complete Bill Of Materials is not available at the moment, but Richard Körber put together [this very nice document](https://shred.github.io/a500-bom/index.html) (Thanks!).
 
 [The community-maintained BOM for the A500++](https://docs.google.com/spreadsheets/d/13xq2P7Ha_PA6r3vfPw77Q9PaSZYWncYfNpqhrwdvhaY/edit#gid=0) should also be a close match.
 
